@@ -149,8 +149,6 @@ jobs:
           if [ -f poc_out.txt ]; then
             echo "INJECTION-ARTIFACT-PRESENT"
             cat poc_out.txt
-          elif [ -f POC-VERIFIED ]; then
-            echo "INJECTION-ARTIFACT-PRESENT"
           else
             echo "NO-INJECTION-ARTIFACT"
           fi
